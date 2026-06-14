@@ -201,3 +201,4 @@ OLLAMA_MODEL=llama3
 - **Naming Conventions**: String similarity matching assumes that drifted names share at least 75% character overlap. For servers with completely different naming structures, they must share a common IP address in both databases to be classified as a naming mismatch, otherwise they will be logged as one missing and one untracked host.
 - **Agent Token Lengths**: To keep LLM usage cost-effective and prevent timeout thresholds, the analysis engine groups and summarizes large raw tables before feeding them into prompts.
 - **Local Ollama Availability**: When utilizing `Ollama (Local)`, the Ollama daemon must be running at the configured endpoint and the target model (e.g. `llama3`) must be pulled in advance.
+"# inventory_reconcilation_tool" 
