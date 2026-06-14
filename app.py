@@ -114,8 +114,8 @@ if st.session_state["workflow_results"] is None:
     with run_col2:
         if st.button("💡 Load Default Demo Datasets (Recommended for quick testing)", use_container_width=False):
             try:
-                cmdb_demo = pd.read_csv("data/cmdb_inventory.csv")
-                with open("data/live_inventory.json", "r") as f:
+                cmdb_demo = pd.read_csv("data/sample_input.csv")
+                with open("data/sample_input.json", "r") as f:
                     live_demo_data = json.load(f)
                 live_demo = pd.DataFrame(live_demo_data)
                 
