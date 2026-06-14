@@ -5,13 +5,13 @@ An AI-powered, multi-agent IT reconciliation engine that automatically detects, 
 ---
 
 ## 👥 Team Members & Resumes
-* **Team Name**: *[Enter Your Team Name here]*
+* **Team Name**: **Team 6**
 * **Team Members**:
-  * **Member 1**: *[Name]* - Role: UI/UX & Streamlit Developer
-  * **Member 2**: *[Name]* - Role: Python Backend & Data Processor
-  * **Member 3**: *[Name]* - Role: LLM Prompts & AI Integration Engineer
-  * **Member 4**: *[Name]* - Role: QA Tester & DevOps Engineer
-* **Resumes**: Resumes for all team members are saved in PDF format in the `/resumes` folder (containing 10th, 12th, and Undergrad CGPA/Percentages).
+  * **Member 1**: **Mummana Akanksha** - Role: Lead Full-Stack Developer & UI Architect
+  * **Member 2**: **Kasireddy Jahnavi** - Role: Backend & Data Processing Engineer
+  * **Member 3**: **Parsha Sri Harshitha** - Role: LLM Prompts & AI Integration Specialist
+  * **Member 4**: **Doddi Harsha Sri** - Role: Quality Assurance & Documentation Engineer
+* **Resumes**: Resumes for all team members are saved in PDF format in the [resumes](./resumes) folder (containing 10th, 12th, and Undergrad CGPA/Percentages).
 
 ---
 
@@ -122,8 +122,8 @@ sequenceDiagram
 ### Steps
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/AI_prototype_challenge.git
-   cd AI_prototype_challenge
+    git clone https://github.com/akankshamummana-875/Inventory-Reconciliation-Tool.git
+    cd Inventory-Reconciliation-Tool
    ```
 
 2. **Create and activate a virtual environment**:
